@@ -1,0 +1,40 @@
+title: "雨夜"
+special_requirements: "整体基调压抑克制，女主角的情绪需要层层递进，从平静到崩溃"
+
+characters:
+  林晓:
+    voice: "alloy"
+    description: "25岁女性，温柔但倔强，声音清亮但此刻压抑"
+    default_emotion: "sad"
+
+scenes:
+  - scene_id: "scene_1"
+    setting: "雨夜站台"
+    atmosphere: "压抑、潮湿、离别"
+    bgm: null
+    sfx: ["rain_ambient"]
+    lines:
+      - character: 林晓
+        text: "我没事。"
+        stage_direction: "平静但克制，语速正常"
+        pause_after_sec: 0.5
+
+      - character: 林晓
+        text: "真的没事。"
+        stage_direction: "重复强调，声音微颤，语速放慢"
+        pause_after_sec: 0.8
+
+      - character: 林晓
+        text: "你走吧。"
+        stage_direction: "压低声音，短促，每个字之间有微小停顿"
+        pause_after_sec: 1.0
+
+      - character: 林晓
+        text: "别回头。"
+        stage_direction: "声音更低，近乎耳语，带压抑的颤抖"
+        pause_after_sec: 0.5
+
+      - character: 林晓
+        text: "求你了。"
+        stage_direction: "情绪崩溃，哽咽，尾音颤抖，停顿2秒后完全静默"
+        pause_after_sec: 2.0

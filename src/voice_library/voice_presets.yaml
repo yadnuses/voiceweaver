@@ -1,0 +1,154 @@
+# 音色预设库
+# 架构原则: 语义标签与引擎解耦，engine_params 存储引擎特定参数
+# 当前可用: DashScope sambert 系列 (12款)
+# 预留接入: CosyVoice系统音色、S2 Pro参考音频克隆
+
+version: "1.0"
+source_note: "DashScope sambert 个性化语音合成模型，每个模型对应一个固定说话人"
+
+voices:
+  # ─────────── 男声 ───────────
+  - id: "zhiyuan"
+    name: "知远"
+    gender: "male"
+    age_group: "young_adult"
+    personality: ["沉稳", "内敛", "有深度"]
+    voice_quality: ["温和", "磁性", "低音"]
+    description: "28岁左右男性，声音温和有磁性，偏低音，适合成熟稳重的男主角"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhiyuan-v1" }
+      cosyvoice: { voice_id: "longyichen" }
+
+  - id: "zhida"
+    name: "知达"
+    gender: "male"
+    age_group: "young_adult"
+    personality: ["干练", "清爽", "理性"]
+    voice_quality: ["清亮", "干脆", "利落"]
+    description: "27岁左右男性，声音清亮干脆，适合职场精英、理性冷静的角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhida-v1" }
+      cosyvoice: { voice_id: "longanlang" }
+
+  - id: "zhishu"
+    name: "知书"
+    gender: "male"
+    age_group: "middle"
+    personality: ["博才", "儒雅", "睿智"]
+    voice_quality: ["浑厚", "有磁性", "讲故事感"]
+    description: "35岁左右男性，声音浑厚有磁性，适合说书人、老师、知识分子角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhishu-v1" }
+      cosyvoice: { voice_id: "longxiu_v2" }
+
+  - id: "zhifei"
+    name: "知飞"
+    gender: "male"
+    age_group: "young_adult"
+    personality: ["热血", "激昂", "正义"]
+    voice_quality: ["明亮", "热血", "力量感"]
+    description: "25岁左右男性，声音明亮有力量感，适合热血青年、英雄、战士角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhifei-v1" }
+      cosyvoice: { voice_id: "longfei_v2" }
+
+  - id: "zhinan"
+    name: "知楠"
+    gender: "male"
+    age_group: "young_adult"
+    personality: ["温暖", "阳光", "亲切"]
+    voice_quality: ["温暖", "明亮", "少年感"]
+    description: "24岁左右男性，声音温暖有少年感，适合阳光男孩、邻家哥哥角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhinan-v1" }
+      cosyvoice: { voice_id: "longhan_v2" }
+
+  # ─────────── 女声 ───────────
+  - id: "zhichu"
+    name: "知初"
+    gender: "female"
+    age_group: "young_adult"
+    personality: ["温柔", "细腻", "清新"]
+    voice_quality: ["柔和", "清新", "细腻"]
+    description: "25岁左右女性，声音柔和清新，适合温柔女主、清新文艺角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhichu-v1" }
+      cosyvoice: { voice_id: "longwanjun" }
+
+  - id: "zhiming"
+    name: "知明"
+    gender: "female"
+    age_group: "young_adult"
+    personality: ["知性", "优雅", "从容"]
+    voice_quality: ["知性", "优雅", "温润"]
+    description: "28岁左右女性，声音知性优雅，适合职场女性、知性姐姐角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhiming-v1" }
+      cosyvoice: { voice_id: "longanwen" }
+
+  - id: "zhistella"
+    name: "知Stella"
+    gender: "female"
+    age_group: "young_adult"
+    personality: ["活泼", "甜美", "元气"]
+    voice_quality: ["甜美", "清脆", "明亮"]
+    description: "23岁左右女性，声音甜美清脆，适合元气少女、甜妹角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhistella-v1" }
+      cosyvoice: { voice_id: "longhua_v2" }
+
+  - id: "zhimo"
+    name: "知墨"
+    gender: "female"
+    age_group: "young_adult"
+    personality: ["清冷", "文艺", "内敛"]
+    voice_quality: ["清冷", "文艺", "低沉"]
+    description: "26岁左右女性，声音清冷文艺，适合文艺女青年、清冷女神角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhimo-v1" }
+      cosyvoice: { voice_id: "longmiao_v2" }
+
+  - id: "zhiya"
+    name: "知雅"
+    gender: "female"
+    age_group: "young_adult"
+    personality: ["高雅", "温柔", "知性"]
+    voice_quality: ["高雅", "温柔", "知性"]
+    description: "27岁左右女性，声音高雅温柔，适合贵妇人、女神、优雅女性角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhiya-v1" }
+      cosyvoice: { voice_id: "longqiang_v2" }
+
+  - id: "zhijing"
+    name: "知静"
+    gender: "female"
+    age_group: "middle"
+    personality: ["沉稳", "安静", "可靠"]
+    voice_quality: ["沉稳", "安静", "可靠"]
+    description: "35岁左右女性，声音沉稳安静，适合成熟女性、母亲、可靠角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhijing-v1" }
+      cosyvoice: { voice_id: "longbaizhi" }
+
+  - id: "zhiying"
+    name: "知颖"
+    gender: "female"
+    age_group: "young_adult"
+    personality: ["聪慧", "灵动", "活泼"]
+    voice_quality: ["灵动", "聪慧", "活泼"]
+    description: "24岁左右女性，声音聪慧灵动，适合聪明女孩、活泼女二角色"
+    source: "sambert_preset"
+    engine_params:
+      sambert: { model: "sambert-zhiying-v1" }
+      cosyvoice: { voice_id: "longyan_v2" }
