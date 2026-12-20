@@ -164,7 +164,7 @@ Then add it to the `get_tts_engine()` dispatcher in `src/api/server.py`.
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 
 ## 核心功能
@@ -309,4 +309,4 @@ class MyTTSEngine(TTSEngine):
 
 ## License
 
-MIT
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
